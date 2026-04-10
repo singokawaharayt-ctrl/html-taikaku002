@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0057d8" />
+    <title>建物対角線計算アプリ</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>建物の対角線計算</h1>
+      <p class="description">
+        建物の縦・横を入力すると、90を加算した値で対角線を計算します（最大6か所）。
+      </p>
+
+      <form id="calc-form" class="form">
+        <div class="input-grid">
+          <div class="input-card">
+            <h3>1か所目</h3>
+            <p class="helper">下の数値を入力すると、910倍した値が縦・横に反映されます。</p>
+            <label>
+              縦変換用（×910前）
+              <input id="source-length-1" type="number" step="any" min="0" placeholder="例: 1.2" />
+            </label>
+            <label>
+              横変換用（×910前）
+              <input id="source-width-1" type="number" step="any" min="0" placeholder="例: 0.8" />
+            </label>
+            <label>
+              縦（m）
+              <input id="length-1" type="number" step="any" min="0" placeholder="例: 12" required />
+            </label>
+            <label>
+              横（m）
+              <input id="width-1" type="number" step="any" min="0" placeholder="例: 8" required />
+            </label>
+          </div>
+          <div class="input-card">
+            <h3>2か所目</h3>
+            <p class="helper">下の数値を入力すると、910倍した値が縦・横に反映されます。</p>
+            <label>
+              縦変換用（×910前）
+              <input id="source-length-2" type="number" step="any" min="0" placeholder="例: 1.2" />
+            </label>
+            <label>
+              横変換用（×910前）
+              <input id="source-width-2" type="number" step="any" min="0" placeholder="例: 0.8" />
+            </label>
+            <label>
+              縦（m）
+              <input id="length-2" type="number" step="any" min="0" placeholder="例: 12" />
+            </label>
+            <label>
+              横（m）
+              <input id="width-2" type="number" step="any" min="0" placeholder="例: 8" />
+            </label>
+          </div>
+          <div class="input-card">
+            <h3>3か所目</h3>
+            <p class="helper">下の数値を入力すると、910倍した値が縦・横に反映されます。</p>
+            <label>
+              縦変換用（×910前）
+              <input id="source-length-3" type="number" step="any" min="0" placeholder="例: 1.2" />
+            </label>
+            <label>
+              横変換用（×910前）
+              <input id="source-width-3" type="number" step="any" min="0" placeholder="例: 0.8" />
+            </label>
+            <label>
+              縦（m）
+              <input id="length-3" type="number" step="any" min="0" placeholder="例: 12" />
+            </label>
+            <label>
+              横（m）
+              <input id="width-3" type="number" step="any" min="0" placeholder="例: 8" />
+            </label>
+          </div>
+          <div class="input-card">
+            <h3>4か所目</h3>
+            <p class="helper">下の数値を入力すると、910倍した値が縦・横に反映されます。</p>
+            <label>
+              縦変換用（×910前）
+              <input id="source-length-4" type="number" step="any" min="0" placeholder="例: 1.2" />
+            </label>
+            <label>
+              横変換用（×910前）
+              <input id="source-width-4" type="number" step="any" min="0" placeholder="例: 0.8" />
+            </label>
+            <label>
+              縦（m）
+              <input id="length-4" type="number" step="any" min="0" placeholder="例: 12" />
+            </label>
+            <label>
+              横（m）
+              <input id="width-4" type="number" step="any" min="0" placeholder="例: 8" />
+            </label>
+          </div>
+          <div class="input-card">
+            <h3>5か所目</h3>
+            <p class="helper">下の数値を入力すると、910倍した値が縦・横に反映されます。</p>
+            <label>
+              縦変換用（×910前）
+              <input id="source-length-5" type="number" step="any" min="0" placeholder="例: 1.2" />
+            </label>
+            <label>
+              横変換用（×910前）
+              <input id="source-width-5" type="number" step="any" min="0" placeholder="例: 0.8" />
+            </label>
+            <label>
+              縦（m）
+              <input id="length-5" type="number" step="any" min="0" placeholder="例: 12" />
+            </label>
+            <label>
+              横（m）
+              <input id="width-5" type="number" step="any" min="0" placeholder="例: 8" />
+            </label>
+          </div>
+          <div class="input-card">
+            <h3>6か所目</h3>
+            <p class="helper">下の数値を入力すると、910倍した値が縦・横に反映されます。</p>
+            <label>
+              縦変換用（×910前）
+              <input id="source-length-6" type="number" step="any" min="0" placeholder="例: 1.2" />
+            </label>
+            <label>
+              横変換用（×910前）
+              <input id="source-width-6" type="number" step="any" min="0" placeholder="例: 0.8" />
+            </label>
+            <label>
+              縦（m）
+              <input id="length-6" type="number" step="any" min="0" placeholder="例: 12" />
+            </label>
+            <label>
+              横（m）
+              <input id="width-6" type="number" step="any" min="0" placeholder="例: 8" />
+            </label>
+          </div>
+        </div>
+
+        <button type="submit">計算する</button>
+      </form>
+
+      <section class="result" aria-live="polite">
+        <h2>計算結果</h2>
+        <div id="results-list">
+          <p>まだ計算されていません</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
